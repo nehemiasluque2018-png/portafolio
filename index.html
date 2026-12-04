@@ -1,0 +1,138 @@
+<!doctype html>
+<!-- Indica al navegador que esta página usa el estándar HTML5. -->
+<html lang="es">
+<head>
+  <!-- Configura los caracteres, el idioma y la escala para móviles. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio personal de Nehemías Luque">
+  <!-- Nombre que aparece en la pestaña del navegador. -->
+  <title>N-L portafolio</title>
+  <!-- Prepara la conexión para descargar la tipografía Inter. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Carga primero el reinicio de estilos y luego el diseño del sitio. -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- defer ejecuta el archivo cuando el HTML ya se terminó de leer. -->
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Fondo que oscurece y desenfoca la página al abrir el menú móvil. -->
+  <div class="page-shade" id="page-shade" aria-hidden="true"></div>
+  <!-- Barra superior con navegación y enlaces de contacto. -->
+  <header class="topbar">
+    <!-- Hamburguesa que se ve en celular; sus tres líneas forman el icono. -->
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+    <!-- Estos botones se muestran en computadora para cambiar de sección. -->
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <button class="nav-button is-active" data-section="inicio">Inicio</button>
+      <button class="nav-button" data-section="proyectos">Proyectos</button>
+      <button class="nav-button" data-section="sobre-mi">Sobre mí</button>
+    </nav>
+    <!-- Cada enlace abre una red social o el correo en otra pestaña. -->
+    <div class="contact-links">
+      <span>Contacto</span>
+      <a href="https://www.instagram.com/nemi_luque" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="img/instagram.png" alt=""></a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;to=nehemiasluque2018@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail"><img src="img/gmail.png" alt=""></a>
+      <a href="https://github.com/nehemiasluque2018-png" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="img/github.png" alt=""></a>
+    </div>
+  </header>
+
+  <!-- Menú lateral que JavaScript muestra en pantallas pequeñas. -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Navegación móvil" aria-hidden="true">
+    <button class="nav-button is-active" data-section="inicio">Inicio</button>
+    <button class="nav-button" data-section="proyectos">Proyectos</button>
+    <button class="nav-button" data-section="sobre-mi">Sobre mí</button>
+  </nav>
+
+  <!-- Contenedor de las tres vistas principales del portafolio. -->
+  <main class="site-main">
+    <!-- Inicio: presentación, ilustración y elementos decorativos. -->
+    <section class="view home-view is-visible" id="inicio" aria-labelledby="home-title">
+      <div class="home-copy">
+        <h1 id="home-title">Hola soy <strong>Nehemias Luque</strong>, un estudiante técnico en desarrollo de software</h1>
+      </div>
+      <img class="home-illustration" src="img/ilustracion.png" alt="Ilustración de un estudiante trabajando en una computadora">
+      <img class="decoration deco-cross" src="img/cruz.png" alt="">
+      <img class="decoration deco-spider" src="img/arana.png" alt="">
+      <img class="decoration deco-headphones" src="img/auriculares.png" alt="">
+      <img class="decoration deco-guitar" src="img/guitarra.png" alt="">
+      <img class="decoration deco-skate" src="img/skate.png" alt="">
+      <!-- Adornos adicionales ubicados en los márgenes libres del inicio. -->
+      <img class="decoration deco-heart deco-home-heart" src="img/corazon.png" alt="">
+      <img class="decoration deco-monitor deco-home-monitor" src="img/monitor.png" alt="">
+      <img class="decoration deco-car deco-home-car" src="img/auto.png" alt="">
+      <img class="decoration deco-ball deco-home-ball" src="img/pelota.png" alt="">
+    </section>
+
+    <!-- Proyectos: cuatro botones que muestran sus detalles al seleccionarlos. -->
+    <section class="view projects-view" id="proyectos" aria-labelledby="projects-title" hidden>
+      <h1 class="section-title" id="projects-title">Mis proyectos</h1>
+      <div class="project-grid">
+        <button class="project-card" data-project="sonido" aria-label="Abrir Turnero para un equipo de sonido">
+          <img src="img/3_turnero_equipo_de_sonido.png" alt="Captura del turnero para un equipo de sonido">
+          <span>Turnero para un equipo de sonido</span>
+        </button>
+        <button class="project-card" data-project="fintech" aria-label="Abrir Fintech ARBA">
+          <img src="img/4_fintech_arba.png" alt="Captura del proyecto Fintech ARBA">
+          <span>Fintech ARBA</span>
+        </button>
+        <button class="project-card" data-project="soporte" aria-label="Abrir Soporte técnico">
+          <img src="img/2_soporte_tecnico_hd.png" alt="Captura del sitio de Soporte técnico">
+          <span>Soporte técnico</span>
+        </button>
+        <button class="project-card" data-project="lavadero" aria-label="Abrir Turnero de lavadero de autos">
+          <img src="img/1_lavadero_luque.png" alt="Captura del turnero de lavadero de autos">
+          <span>Turnero de lavadero de autos</span>
+        </button>
+      </div>
+      <img class="decoration deco-heart" src="img/corazon.png" alt="">
+      <img class="decoration deco-monitor" src="img/monitor.png" alt="">
+      <img class="decoration deco-car" src="img/auto.png" alt="">
+      <img class="decoration deco-ball" src="img/pelota.png" alt="">
+      <!-- Más dibujos para ocupar con moderación los bordes de proyectos. -->
+      <img class="decoration deco-guitar deco-project-guitar" src="img/guitarra.png" alt="">
+      <img class="decoration deco-cross deco-project-cross" src="img/cruz.png" alt="">
+      <img class="decoration deco-headphones deco-project-headphones" src="img/auriculares.png" alt="">
+    </section>
+
+    <!-- Sobre mí: fotografía y texto biográfico. -->
+    <section class="view about-view" id="sobre-mi" aria-labelledby="about-title" hidden>
+      <h1 class="section-title" id="about-title">Sobre mí</h1>
+      <div class="about-content">
+        <img class="about-photo" src="img/foto.jpg" alt="Foto de Nehemías Ariel Luque">
+        <div class="about-copy">
+          <p>¡Hola! Soy <strong>Nehemías Ariel Luque</strong>, nacido en Dolores, estudiante de la Tecnicatura Superior en Desarrollo de Software en el terciario de Dolores ISDYT N°26, apasionado por la programación y la tecnología.</p>
+          <p>Me considero una persona con ganas de aprender, mejorar constantemente y enfrentar nuevos desafíos. Mi objetivo es seguir creciendo como desarrollador de software, adquirir más experiencia y participar en proyectos que me permitan aplicar y ampliar mis conocimientos.</p>
+        </div>
+      </div>
+      <img class="decoration deco-spider" src="img/arana.png" alt="">
+      <img class="decoration deco-headphones" src="img/auriculares.png" alt="">
+      <img class="decoration deco-heart" src="img/corazon.png" alt="">
+      <!-- Adornos nuevos en los espacios inferiores de la biografía. -->
+      <img class="decoration deco-cross deco-about-cross" src="img/cruz.png" alt="">
+      <img class="decoration deco-skate deco-about-skate" src="img/skate.png" alt="">
+    </section>
+  </main>
+
+  <!-- Fondo y tarjeta donde JavaScript inserta el proyecto elegido. -->
+  <div class="project-backdrop" id="project-backdrop" hidden></div>
+  <article class="project-detail" id="project-detail" aria-live="polite" hidden>
+    <h2 id="detail-title"></h2>
+    <div class="detail-content">
+      <img id="detail-image" src="" alt="">
+      <div class="detail-copy">
+        <p id="detail-description"></p>
+        <div class="technology-list">
+          <h3>Tecnologías utilizadas:</h3>
+          <ul id="detail-technologies"></ul>
+        </div>
+      </div>
+    </div>
+  </article>
+</body>
+</html>

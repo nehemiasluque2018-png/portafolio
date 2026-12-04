@@ -1,0 +1,38 @@
+/* Restablece los estilos básicos del navegador para empezar de forma uniforme. */
+/* Hace que las medidas incluyan relleno y bordes de forma uniforme. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Quita márgenes que los navegadores agregan por defecto. */
+html, body, h1, h2, h3, p, ul {
+  margin: 0;
+}
+
+/* Mantiene la misma tipografía en botones y controles de formulario. */
+button, input, textarea, select {
+  font: inherit;
+}
+
+/* Permite definir después el borde de los botones desde nuestros estilos. */
+button {
+  border: 0;
+}
+
+/* Evita espacios debajo de las imágenes y que excedan a su contenedor. */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Define una sangría consistente para las listas. */
+ul {
+  padding-left: 1.25rem;
+}
+
+/* Hace que los elementos marcados como hidden no se muestren. */
+[hidden] {
+  display: none !important;
+}
